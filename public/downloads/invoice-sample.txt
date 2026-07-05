@@ -1,0 +1,8 @@
+QikLab Connect
+Sample Invoice
+
+Order: 7001
+Item: Orbit 5G Indoor Router
+Total: $197.99
+
+This is a local training file used by the vulnerable download endpoint.

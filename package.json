@@ -1,0 +1,10 @@
+{
+  "name": "qiklab-vulnerable-commerce",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local intentionally vulnerable e-commerce training lab for students.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}

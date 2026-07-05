@@ -1,0 +1,232 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "email": "admin@qiklab.local",
+      "password": "admin123",
+      "role": "admin",
+      "displayName": "QikLab Admin",
+      "company": "QikLab Connect",
+      "creditLimit": 99999,
+      "apiKey": "admin-live-key-do-not-use"
+    },
+    {
+      "id": 2,
+      "username": "maya",
+      "email": "maya@example.com",
+      "password": "maya123",
+      "role": "customer",
+      "displayName": "Maya Sharma",
+      "company": "North Campus IT",
+      "creditLimit": 900,
+      "apiKey": "cust-maya-8362"
+    },
+    {
+      "id": 3,
+      "username": "sam",
+      "email": "sam@example.com",
+      "password": "sam123",
+      "role": "customer",
+      "displayName": "Sam Wilson",
+      "company": "Riverside Retail",
+      "creditLimit": 450,
+      "apiKey": "cust-sam-4911"
+    }
+  ],
+  "products": [
+    {
+      "id": 101,
+      "slug": "orbit-5g-router",
+      "name": "Orbit 5G Indoor Router",
+      "category": "Routers",
+      "price": 219.99,
+      "stock": 17,
+      "image": "/assets/orbit-router.png",
+      "tags": [
+        "5g",
+        "wifi 6",
+        "sim router"
+      ],
+      "description": "Dual-band Wi-Fi 6 router with 5G failover, external antenna ports, and a guided setup wizard.",
+      "specs": [
+        "5G/LTE fallback",
+        "Wi-Fi 6",
+        "4 x Gigabit LAN",
+        "Nano-SIM slot"
+      ]
+    },
+    {
+      "id": 102,
+      "slug": "metro-lte-gateway",
+      "name": "Metro LTE Gateway",
+      "category": "Routers",
+      "price": 139.5,
+      "stock": 26,
+      "image": "/assets/metro-gateway.png",
+      "tags": [
+        "lte",
+        "gateway",
+        "small business"
+      ],
+      "description": "Compact LTE gateway for kiosks, pop-up stores, and small offices that need quick connectivity.",
+      "specs": [
+        "CAT 12 LTE",
+        "Dual SIM",
+        "VPN passthrough",
+        "Wall mount"
+      ]
+    },
+    {
+      "id": 201,
+      "slug": "voxlite-ip-phone",
+      "name": "VoxLite IP Desk Phone",
+      "category": "VoIP",
+      "price": 89.99,
+      "stock": 43,
+      "image": "/assets/voxlite-phone.png",
+      "tags": [
+        "voip",
+        "sip",
+        "office"
+      ],
+      "description": "SIP desk phone with HD voice, quick transfer keys, and Power-over-Ethernet support.",
+      "specs": [
+        "2 SIP accounts",
+        "PoE",
+        "HD speaker",
+        "Headset jack"
+      ]
+    },
+    {
+      "id": 202,
+      "slug": "callpod-conference-kit",
+      "name": "CallPod Conference Kit",
+      "category": "VoIP",
+      "price": 169.99,
+      "stock": 12,
+      "image": "/assets/callpod-kit.png",
+      "tags": [
+        "conference",
+        "speaker",
+        "voip"
+      ],
+      "description": "USB/SIP conference speaker kit tuned for classrooms, huddle rooms, and hybrid workshops.",
+      "specs": [
+        "360-degree pickup",
+        "USB-C",
+        "SIP bridge",
+        "Echo cancellation"
+      ]
+    },
+    {
+      "id": 301,
+      "slug": "ridge-mimo-antenna",
+      "name": "Ridge MIMO Antenna",
+      "category": "Antennas",
+      "price": 74.25,
+      "stock": 31,
+      "image": "/assets/ridge-antenna.png",
+      "tags": [
+        "mimo",
+        "outdoor",
+        "antenna"
+      ],
+      "description": "Weather-sealed directional MIMO antenna for LTE and 5G gateways in weak-signal areas.",
+      "specs": [
+        "2x2 MIMO",
+        "IP65",
+        "SMA connectors",
+        "Pole mount kit"
+      ]
+    },
+    {
+      "id": 401,
+      "slug": "pulse-mini-ups",
+      "name": "Pulse Mini UPS",
+      "category": "Power",
+      "price": 49.99,
+      "stock": 38,
+      "image": "/assets/pulse-ups.png",
+      "tags": [
+        "ups",
+        "backup",
+        "router power"
+      ],
+      "description": "Small DC backup battery that keeps a gateway, router, or ONT online during short outages.",
+      "specs": [
+        "12V/9V output",
+        "8800mAh",
+        "Auto switchover",
+        "LED charge meter"
+      ]
+    }
+  ],
+  "carts": {},
+  "orders": [
+    {
+      "id": 7001,
+      "userId": 2,
+      "customerName": "Maya Sharma",
+      "email": "maya@example.com",
+      "createdAt": "2026-07-01T10:30:00.000Z",
+      "address": "12 Lab Street, Pune",
+      "coupon": "WELCOME10",
+      "total": 197.99,
+      "status": "packed",
+      "notes": "Deliver after 4 PM",
+      "items": [
+        {
+          "productId": 101,
+          "name": "Orbit 5G Indoor Router",
+          "quantity": 1,
+          "unitPrice": 219.99
+        }
+      ]
+    },
+    {
+      "id": 7002,
+      "userId": 3,
+      "customerName": "Sam Wilson",
+      "email": "sam@example.com",
+      "createdAt": "2026-07-02T12:15:00.000Z",
+      "address": "42 Router Row, Mumbai",
+      "coupon": "",
+      "total": 89.99,
+      "status": "delivered",
+      "notes": "Receipt requested",
+      "items": [
+        {
+          "productId": 201,
+          "name": "VoxLite IP Desk Phone",
+          "quantity": 1,
+          "unitPrice": 89.99
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "productId": 101,
+      "userId": 2,
+      "author": "Maya",
+      "title": "Good signal boost",
+      "body": "Easy setup and stable failover for our classroom lab.",
+      "rating": 5,
+      "createdAt": "2026-06-29T08:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "productId": 301,
+      "userId": 3,
+      "author": "Sam",
+      "title": "Mounted outside the shop",
+      "body": "The antenna gave our LTE gateway a much cleaner connection.",
+      "rating": 4,
+      "createdAt": "2026-06-30T13:00:00.000Z"
+    }
+  ],
+  "supportTickets": [],
+  "sessions": {}
+}
